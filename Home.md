@@ -1,6 +1,6 @@
 # Music UI Flutter Web.
 
-<img src="assets/images/Screenshot.png">
+<img src="https://github.com/imSanjaySoni/Flutter-web-Music-UI/blob/master/assets/images/Screenshot.png?raw=true">
 
 ## Web Set up
   Run the following commands to use the latest version of the Flutter SDK from the beta channel and enable web support:
@@ -15,7 +15,7 @@ flutter upgrade
 flutter config --enable-web
 ```
 ### Create and run
-  To create a new app for use with web support (in addition to mobile support), run the following commands, substituting myap   with the name of your project:
+  To create a new app for use with web support (in addition to mobile support), run the following commands, substituting myapp   with the name of your project:
 
 ```bash
 flutter create myapp
